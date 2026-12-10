@@ -1,26 +1,81 @@
 [
   {
     "id": "widgets",
-    "title": "Как добавить виджеты",
-    "subtitle": "Home Screen, Lock Screen и Control Center",
-    "file": "01-widgets.md"
+    "devices": [
+      "iphone",
+      "ipad",
+      "mac"
+    ],
+    "localizations": {
+      "en": {
+        "title": "How to add widgets",
+        "subtitle": "Home Screen, Lock Screen and Control Center",
+        "file": "guides/en/widgets.md"
+      },
+      "ru": {
+        "title": "Как добавить виджеты",
+        "subtitle": "Home Screen, Lock Screen и Control Center",
+        "file": "guides/ru/widgets.md"
+      }
+    }
   },
   {
     "id": "shortcuts",
-    "title": "Как настроить Shortcuts",
-    "subtitle": "Быстрые команды для ВПН — и точка",
-    "file": "02-shortcuts.md"
+    "devices": [
+      "iphone",
+      "ipad",
+      "mac"
+    ],
+    "localizations": {
+      "en": {
+        "title": "How to set up Shortcuts",
+        "subtitle": "Quick commands for ВПН — и точка",
+        "file": "guides/en/shortcuts.md"
+      },
+      "ru": {
+        "title": "Как настроить Shortcuts",
+        "subtitle": "Быстрые команды для ВПН — и точка",
+        "file": "guides/ru/shortcuts.md"
+      }
+    }
   },
   {
     "id": "action-button",
-    "title": "VPN на Action Button",
-    "subtitle": "Запуск ВПН — и точка с кнопки действия",
-    "file": "03-action-button-vpn.md"
+    "devices": [
+      "iphone",
+      "mac"
+    ],
+    "localizations": {
+      "en": {
+        "title": "VPN on the Action Button",
+        "subtitle": "Start ВПН — и точка with the Action Button",
+        "file": "guides/en/action-button.md"
+      },
+      "ru": {
+        "title": "VPN на Action Button",
+        "subtitle": "Запуск ВПН — и точка с кнопки действия",
+        "file": "guides/ru/action-button.md"
+      }
+    }
   },
   {
     "id": "auto-vpn-apps",
-    "title": "Автовключение VPN для приложений",
-    "subtitle": "Автоматизация через Shortcuts",
-    "file": "04-auto-vpn-apps.md"
+    "devices": [
+      "iphone",
+      "ipad",
+      "mac"
+    ],
+    "localizations": {
+      "en": {
+        "title": "Turn on the VPN for apps",
+        "subtitle": "Automation with Shortcuts",
+        "file": "guides/en/auto-vpn-apps.md"
+      },
+      "ru": {
+        "title": "Автовключение VPN для приложений",
+        "subtitle": "Автоматизация через Shortcuts",
+        "file": "guides/ru/auto-vpn-apps.md"
+      }
+    }
   }
 ]
