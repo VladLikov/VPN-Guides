@@ -3,8 +3,7 @@
     "id": "widgets",
     "devices": [
       "iphone",
-      "ipad",
-      "mac"
+      "ipad"
     ],
     "localizations": {
       "en": {
@@ -23,8 +22,7 @@
     "id": "shortcuts",
     "devices": [
       "iphone",
-      "ipad",
-      "mac"
+      "ipad"
     ],
     "localizations": {
       "en": {
@@ -42,8 +40,7 @@
   {
     "id": "action-button",
     "devices": [
-      "iphone",
-      "mac"
+      "iphone"
     ],
     "localizations": {
       "en": {
@@ -62,8 +59,7 @@
     "id": "auto-vpn-apps",
     "devices": [
       "iphone",
-      "ipad",
-      "mac"
+      "ipad"
     ],
     "localizations": {
       "en": {

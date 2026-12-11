@@ -1,13 +1,13 @@
 # ВПН — и точка: instructions
 
-Instructions shown in the iPhone, iPad and Mac apps. The apps download `manifest.json` and the Markdown files it lists from this repository and keep a bundled copy for offline use.
+Instructions shown in the iPhone and iPad app. The Mac app hides its Instructions section while no guide lists `mac`. The apps download `manifest.json` and the Markdown files it lists from this repository and keep a bundled copy for offline use.
 
 ## manifest.json
 
 ```json
 {
   "id": "action-button",
-  "devices": ["iphone", "mac"],
+  "devices": ["iphone"],
   "localizations": {
     "en": { "title": "…", "subtitle": "…", "file": "guides/en/action-button.md" },
     "ru": { "title": "…", "subtitle": "…", "file": "guides/ru/action-button.md" }
